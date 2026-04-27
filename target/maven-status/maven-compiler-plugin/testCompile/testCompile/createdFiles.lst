@@ -1,0 +1,6 @@
+mx/com/simio/companyverification/thirdparty/premium/PremiumThirdPartyServiceTest.class
+mx/com/simio/companyverification/verification/VerificationServiceImplTest.class
+mx/com/simio/companyverification/thirdparty/free/FreeThirdPartyServiceTest.class
+mx/com/simio/companyverification/CompanyverificationApplicationTests.class
+mx/com/simio/companyverification/backend/BackendServiceIntegrationTest.class
+mx/com/simio/companyverification/backend/BackendServiceImplTest.class

@@ -1,0 +1,6 @@
+/Users/amoreno/dev/companyverification/src/test/java/mx/com/simio/companyverification/CompanyverificationApplicationTests.java
+/Users/amoreno/dev/companyverification/src/test/java/mx/com/simio/companyverification/backend/BackendServiceImplTest.java
+/Users/amoreno/dev/companyverification/src/test/java/mx/com/simio/companyverification/backend/BackendServiceIntegrationTest.java
+/Users/amoreno/dev/companyverification/src/test/java/mx/com/simio/companyverification/thirdparty/free/FreeThirdPartyServiceTest.java
+/Users/amoreno/dev/companyverification/src/test/java/mx/com/simio/companyverification/thirdparty/premium/PremiumThirdPartyServiceTest.java
+/Users/amoreno/dev/companyverification/src/test/java/mx/com/simio/companyverification/verification/VerificationServiceImplTest.java
